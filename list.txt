@@ -1,0 +1,89 @@
+TIDESTORE1 3045022100d982eefcd22b9852cc10430b05bf661b82bc14e98d5f6271e7f07aa10ecbeff502203c3885d5418c39c3fa5a0827575b4c9c3394b81ba30282abffb94c5e9874cecf
+{
+ "format": 1,
+ "serial": 1,
+ "made": "2026-12-24T21:10:33Z",
+ "apps": [
+  {
+   "id": "onthisday",
+   "name": "On this day",
+   "version": "1.0",
+   "code": 1,
+   "type": "app",
+   "api": 1,
+   "needs": "2.0",
+   "author": "Tide OS",
+   "text": "What happened on this day in history? Seven events every day, from Wikipedia.",
+   "changes": "First version",
+   "permissions": [
+    "internet"
+   ],
+   "hosts": [
+    "en.wikipedia.org",
+    "api.wikimedia.org"
+   ],
+   "memory": 1024,
+   "size": 3653,
+   "sha256": "348c1c30ff5ff7d034f5cb6f12dd8413f53eac81b4af3f0955457853628a0372",
+   "file": "apps/onthisday/onthisday-1.tapp",
+   "icon": "icons/onthisday.png",
+   "iconSha256": "a1f70762e6889cb6ecedeb5266e1bf7de4a09299dbe6d930ea320117894b048c"
+  },
+  {
+   "id": "shoppinglist",
+   "name": "Shopping list",
+   "version": "1.0",
+   "code": 1,
+   "type": "app",
+   "api": 1,
+   "needs": "2.0",
+   "author": "Tide OS",
+   "text": "Write down what you need and tick it off in the shop. Nothing leaves your phone.",
+   "changes": "First version",
+   "permissions": [],
+   "hosts": [],
+   "memory": 256,
+   "size": 2635,
+   "sha256": "b27b3346d3a7ac0da4547c6801c656ec183a86b70c416687d659ff1f612501f7",
+   "file": "apps/shoppinglist/shoppinglist-1.tapp",
+   "icon": "icons/shoppinglist.png",
+   "iconSha256": "b3f514cbd7bc884aff07bd910dc928a4a5ba7b61a4698607a6b5fa93c70eede1"
+  },
+  {
+   "id": "tictactoe",
+   "name": "Tic Tac Toe",
+   "version": "1.0",
+   "code": 1,
+   "type": "app",
+   "api": 1,
+   "needs": "2.0",
+   "author": "Tide OS",
+   "text": "Three in a row. Play against a friend or against the phone, easy or hard.",
+   "changes": "First version",
+   "permissions": [
+    "sound"
+   ],
+   "hosts": [],
+   "memory": 256,
+   "size": 4958,
+   "sha256": "6fb94a22560ecbaf1680a47a166024eb886c80e239069a8841682b85e755481a",
+   "file": "apps/tictactoe/tictactoe-1.tapp",
+   "icon": "icons/tictactoe.png",
+   "iconSha256": "0da4303260bcae9e8ab0a9de5a53d6ea7c4a2a2e875d5ccfa00b8ea1242e96ce"
+  }
+ ],
+ "prices": {
+  "claude-haiku-5-5": [
+   0.1,
+   0.5
+  ],
+  "claude-sonnet-5-6": [
+   2.0,
+   10.0
+  ],
+  "claude-opus-5-6": [
+   4.0,
+   20.0
+  ]
+ }
+}
