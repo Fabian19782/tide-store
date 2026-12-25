@@ -1,6 +1,26 @@
 """pack.py FOLDER... [--out DIR]: checks an app and packs it as ID.tapp. Needs only Python. The phone checks everything again."""
 import json, os, re, struct, sys, zipfile
 PERMS = ["internet", "sound", "notifications", "pictures", "microphone"]
+KEYS = ["bg", "card", "card2", "text", "dim", "line"]; WALLS = ["Tide", "Dune", "Pine", "Night", "Dawn", "Aurora", "Glacier", "Ember", "Living"]
+def contrast(a, b):                                  # 1 = the same colour, 21 = black on white
+    def lum(c): v = [int(c[i:i + 2], 16) / 255 for i in (1, 3, 5)]; v = [x / 12.92 if x <= .04045 else ((x + .055) / 1.055) ** 2.4 for x in v]; return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]
+    x, y = sorted((lum(a), lum(b))); return (y + .05) / (x + .05)
+def theme(j, bad):                                   # the phone checks the same things
+    t = j.get("theme"); col = re.compile("#[0-9a-fA-F]{6}")
+    if not isinstance(t, dict): bad('a theme needs the part "theme" in app.json')
+    for m in ("light", "dark"):
+        c = t.get(m, {})
+        for k in KEYS + ["accent"]:
+            if not col.fullmatch(str(c.get(k, ""))): bad(f"theme, {m}: {k} must be a colour like #1A2B3C")
+        for b in KEYS[:3]:
+            for f in ("text", "dim"):
+                if (f == "text" or b != "card2") and contrast(c[f], c[b]) < 4.5: bad(f"theme, {m}: {f} on {b} is hard to read ({contrast(c[f], c[b]):.1f}, needs 4.5)")
+    if t.get("shape", "soft") not in ("soft", "round", "square", "leaf"): bad("shape: soft, round, square or leaf")
+    if t.get("wallpaper", "Tide") not in WALLS: bad(f"wallpaper: one of {', '.join(WALLS)}")
+    if t.get("sound", "beep") not in ("piano", "organ", "synth", "beep") or not 60 <= t.get("tap", 1500) <= 4000: bad("sound: piano, organ, synth or beep. tap: 60 to 4000")
+    for k in ("good", "bad"):
+        if k in t and (not 1 <= len(t[k]) <= 4 or any(len(n) != 2 or not 60 <= n[0] <= 4000 or not 10 <= n[1] <= 400 for n in t[k])): bad(f"{k}: one to four tones like [784, 120]")
+    if j.get("permissions"): bad("a theme cannot have permissions")
 def check(folder):                                   # returns app.json, or stops with a text that says what is wrong
     def bad(t): raise SystemExit(f"{folder}: {t}")
     try: j = json.load(open(os.path.join(folder, "app.json"), encoding="utf-8"))
@@ -10,7 +30,8 @@ def check(folder):                                   # returns app.json, or stop
     if not re.fullmatch(r"[0-9.]{1,11}", str(j.get("version", ""))): bad('version: for example "1.0"')
     if not isinstance(j.get("code"), int) or j["code"] < 1: bad("code: a number that grows with every version, starts at 1")
     if len(j.get("text", "").encode()) > 399: bad("text: 399 characters at most")
-    if j.get("type", "app") != "app" or j.get("api", 1) != 1: bad("type must be app, api must be 1")
+    if j.get("type", "app") not in ("app", "theme") or j.get("api", 1) != 1: bad("type must be app or theme, api must be 1")
+    if j.get("type") == "theme": theme(j, bad)
     for p in j.get("permissions", []):
         if p not in PERMS: bad(f"unknown permission {p}. Possible: {', '.join(PERMS)}")
     h = j.get("hosts", [])
@@ -18,7 +39,7 @@ def check(folder):                                   # returns app.json, or stop
     if len(h) > 8 or any(not re.fullmatch(r"[a-z0-9-]+(\.[a-z0-9-]+)+", x) for x in h): bad('hosts: up to 8 names like "en.wikipedia.org", without https://')
     if not 64 <= j.get("memory", 512) <= 2048: bad("memory: 64 to 2048 (KB)")
     f = files(folder); size = 0
-    if "main.lua" not in f: bad("main.lua is missing")
+    if "main.lua" not in f and j.get("type") != "theme": bad("main.lua is missing")
     if len(f) > 64: bad("64 files at most")
     for n in f:
         if not re.fullmatch(r"[A-Za-z0-9 _.-]{1,40}", n): bad(f"file name {n}: only letters, digits, space and _ - .")

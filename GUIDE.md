@@ -96,3 +96,19 @@ From Lua itself: `math`, `string`, `table`, `utf8`, `coroutine`, `pcall`, `pairs
 ## 6. Into the store
 
 The list of the store is signed with a key that only the owner has. So you cannot upload an app yourself: open an issue or a pull request with your folder.
+
+## Themes
+
+A theme (Tide OS 2.1 and newer) is a package without a program: only `app.json` and `icon.png`. In `app.json`, `"type"` is `"theme"` and there is one more part:
+
+```json
+"theme": {
+  "light": { "bg": "#EDF8F4", "card": "#FFFFFF", "card2": "#D6EEE5", "text": "#10302A", "dim": "#48695F", "line": "#B5D8CC", "accent": "#0E7F66" },
+  "dark":  { "bg": "#09140F", "card": "#13231D", "card2": "#20362E", "text": "#E9F8F2", "dim": "#92B5A8", "line": "#34504A", "accent": "#6FE3BE" },
+  "shape": "soft", "wallpaper": "Glacier", "sound": "beep", "tap": 1900, "good": [[1175, 60], [1568, 110]], "bad": [[494, 90], [392, 160]]
+}
+```
+
+- `shape`: `soft`, `round`, `square` or `leaf`. `wallpaper`: Tide, Dune, Pine, Night, Dawn, Aurora, Glacier, Ember or Living.
+- `sound`: `piano`, `organ`, `synth` or `beep`. `tap` is the height of the key sound in Hz. `good` and `bad`: one to four tones, each with Hz and milliseconds.
+- `text` must stand out from `bg`, `card` and `card2`, and `dim` from `bg` and `card`, by at least 4.5 to 1. `pack.py` and the phone check this and refuse the theme otherwise.

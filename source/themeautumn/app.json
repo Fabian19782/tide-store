@@ -1,0 +1,58 @@
+{
+ "id": "themeautumn",
+ "name": "Autumn",
+ "version": "1.0",
+ "code": 1,
+ "type": "theme",
+ "api": 1,
+ "needs": "2.1",
+ "author": "Tide OS",
+ "text": "Warm leaves, orange and brown.",
+ "changes": "First version",
+ "permissions": [],
+ "hosts": [],
+ "theme": {
+  "light": {
+   "bg": "#F8EFE3",
+   "card": "#FFFBF4",
+   "card2": "#EADBC6",
+   "text": "#33210F",
+   "dim": "#715638",
+   "line": "#D6C2A6",
+   "accent": "#A84E12"
+  },
+  "dark": {
+   "bg": "#17100A",
+   "card": "#261B12",
+   "card2": "#392A1C",
+   "text": "#F8EEDF",
+   "dim": "#C0A588",
+   "line": "#50402E",
+   "accent": "#F0923C"
+  },
+  "shape": "leaf",
+  "wallpaper": "Ember",
+  "tap": 700,
+  "sound": "piano",
+  "good": [
+   [
+    523,
+    100
+   ],
+   [
+    698,
+    180
+   ]
+  ],
+  "bad": [
+   [
+    349,
+    120
+   ],
+   [
+    262,
+    220
+   ]
+  ]
+ }
+}

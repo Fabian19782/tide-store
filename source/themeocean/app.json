@@ -1,0 +1,62 @@
+{
+ "id": "themeocean",
+ "name": "Deep sea",
+ "version": "1.0",
+ "code": 1,
+ "type": "theme",
+ "api": 1,
+ "needs": "2.1",
+ "author": "Tide OS",
+ "text": "Dark blue like the water at night, with a bright turquoise.",
+ "changes": "First version",
+ "permissions": [],
+ "hosts": [],
+ "theme": {
+  "light": {
+   "bg": "#E8F1F7",
+   "card": "#FFFFFF",
+   "card2": "#D3E3EE",
+   "text": "#0E2433",
+   "dim": "#4C6578",
+   "line": "#B7CCDA",
+   "accent": "#0B7A8C"
+  },
+  "dark": {
+   "bg": "#04101A",
+   "card": "#0C1F2E",
+   "card2": "#183347",
+   "text": "#E6F4FA",
+   "dim": "#8FB0C4",
+   "line": "#2A4A60",
+   "accent": "#35D0DC"
+  },
+  "shape": "round",
+  "wallpaper": "Night",
+  "tap": 640,
+  "sound": "synth",
+  "good": [
+   [
+    440,
+    90
+   ],
+   [
+    660,
+    90
+   ],
+   [
+    880,
+    160
+   ]
+  ],
+  "bad": [
+   [
+    277,
+    120
+   ],
+   [
+    208,
+    220
+   ]
+  ]
+ }
+}

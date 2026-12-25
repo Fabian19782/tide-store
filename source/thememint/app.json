@@ -1,0 +1,58 @@
+{
+ "id": "thememint",
+ "name": "Mint",
+ "version": "1.0",
+ "code": 1,
+ "type": "theme",
+ "api": 1,
+ "needs": "2.1",
+ "author": "Tide OS",
+ "text": "Fresh, light and quiet.",
+ "changes": "First version",
+ "permissions": [],
+ "hosts": [],
+ "theme": {
+  "light": {
+   "bg": "#EDF8F4",
+   "card": "#FFFFFF",
+   "card2": "#D6EEE5",
+   "text": "#10302A",
+   "dim": "#48695F",
+   "line": "#B5D8CC",
+   "accent": "#0E7F66"
+  },
+  "dark": {
+   "bg": "#09140F",
+   "card": "#13231D",
+   "card2": "#20362E",
+   "text": "#E9F8F2",
+   "dim": "#92B5A8",
+   "line": "#34504A",
+   "accent": "#6FE3BE"
+  },
+  "shape": "soft",
+  "wallpaper": "Glacier",
+  "tap": 1900,
+  "sound": "beep",
+  "good": [
+   [
+    1175,
+    60
+   ],
+   [
+    1568,
+    110
+   ]
+  ],
+  "bad": [
+   [
+    494,
+    90
+   ],
+   [
+    392,
+    160
+   ]
+  ]
+ }
+}

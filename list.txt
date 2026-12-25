@@ -1,8 +1,8 @@
-TIDESTORE1 3045022100d982eefcd22b9852cc10430b05bf661b82bc14e98d5f6271e7f07aa10ecbeff502203c3885d5418c39c3fa5a0827575b4c9c3394b81ba30282abffb94c5e9874cecf
+TIDESTORE1 30440220619d26657223e2af57fa42c399d8f80b7f02500a93233c8e69f52e6326b0400202204e093548117777bd0b7f77f1a11a9878d88797570b0776fb90639256df47d266
 {
  "format": 1,
- "serial": 1,
- "made": "2026-12-24T21:10:33Z",
+ "serial": 2,
+ "made": "2026-12-25T13:39:25Z",
  "apps": [
   {
    "id": "onthisday",
@@ -48,6 +48,262 @@ TIDESTORE1 3045022100d982eefcd22b9852cc10430b05bf661b82bc14e98d5f6271e7f07aa10ec
    "file": "apps/shoppinglist/shoppinglist-1.tapp",
    "icon": "icons/shoppinglist.png",
    "iconSha256": "b3f514cbd7bc884aff07bd910dc928a4a5ba7b61a4698607a6b5fa93c70eede1"
+  },
+  {
+   "id": "themeautumn",
+   "name": "Autumn",
+   "version": "1.0",
+   "code": 1,
+   "type": "theme",
+   "api": 1,
+   "needs": "2.1",
+   "author": "Tide OS",
+   "text": "Warm leaves, orange and brown.",
+   "changes": "First version",
+   "permissions": [],
+   "hosts": [],
+   "theme": {
+    "light": {
+     "bg": "#F8EFE3",
+     "card": "#FFFBF4",
+     "card2": "#EADBC6",
+     "text": "#33210F",
+     "dim": "#715638",
+     "line": "#D6C2A6",
+     "accent": "#A84E12"
+    },
+    "dark": {
+     "bg": "#17100A",
+     "card": "#261B12",
+     "card2": "#392A1C",
+     "text": "#F8EEDF",
+     "dim": "#C0A588",
+     "line": "#50402E",
+     "accent": "#F0923C"
+    },
+    "shape": "leaf",
+    "wallpaper": "Ember",
+    "tap": 700,
+    "sound": "piano",
+    "good": [
+     [
+      523,
+      100
+     ],
+     [
+      698,
+      180
+     ]
+    ],
+    "bad": [
+     [
+      349,
+      120
+     ],
+     [
+      262,
+      220
+     ]
+    ]
+   },
+   "size": 2391,
+   "sha256": "4c6beb4a08724d567fd9b1c11356076ea724675db3cb3e191d18a5e06b0c05ca",
+   "file": "apps/themeautumn/themeautumn-1.tapp",
+   "icon": "icons/themeautumn.png",
+   "iconSha256": "95f96d38c459d6e75cd8610804355394e9d655ee2c43cf1da6aff7a5932ba5c8"
+  },
+  {
+   "id": "thememint",
+   "name": "Mint",
+   "version": "1.0",
+   "code": 1,
+   "type": "theme",
+   "api": 1,
+   "needs": "2.1",
+   "author": "Tide OS",
+   "text": "Fresh, light and quiet.",
+   "changes": "First version",
+   "permissions": [],
+   "hosts": [],
+   "theme": {
+    "light": {
+     "bg": "#EDF8F4",
+     "card": "#FFFFFF",
+     "card2": "#D6EEE5",
+     "text": "#10302A",
+     "dim": "#48695F",
+     "line": "#B5D8CC",
+     "accent": "#0E7F66"
+    },
+    "dark": {
+     "bg": "#09140F",
+     "card": "#13231D",
+     "card2": "#20362E",
+     "text": "#E9F8F2",
+     "dim": "#92B5A8",
+     "line": "#34504A",
+     "accent": "#6FE3BE"
+    },
+    "shape": "soft",
+    "wallpaper": "Glacier",
+    "tap": 1900,
+    "sound": "beep",
+    "good": [
+     [
+      1175,
+      60
+     ],
+     [
+      1568,
+      110
+     ]
+    ],
+    "bad": [
+     [
+      494,
+      90
+     ],
+     [
+      392,
+      160
+     ]
+    ]
+   },
+   "size": 2553,
+   "sha256": "255e66b5c74e18429db9bb0c8300c4d220cd9295c8a1082f0a7a4b68dc7fdbaf",
+   "file": "apps/thememint/thememint-1.tapp",
+   "icon": "icons/thememint.png",
+   "iconSha256": "56d755af7a649ceae6113b4fe04db1c89d1a51d88637e76936ed343da43432e2"
+  },
+  {
+   "id": "themeocean",
+   "name": "Deep sea",
+   "version": "1.0",
+   "code": 1,
+   "type": "theme",
+   "api": 1,
+   "needs": "2.1",
+   "author": "Tide OS",
+   "text": "Dark blue like the water at night, with a bright turquoise.",
+   "changes": "First version",
+   "permissions": [],
+   "hosts": [],
+   "theme": {
+    "light": {
+     "bg": "#E8F1F7",
+     "card": "#FFFFFF",
+     "card2": "#D3E3EE",
+     "text": "#0E2433",
+     "dim": "#4C6578",
+     "line": "#B7CCDA",
+     "accent": "#0B7A8C"
+    },
+    "dark": {
+     "bg": "#04101A",
+     "card": "#0C1F2E",
+     "card2": "#183347",
+     "text": "#E6F4FA",
+     "dim": "#8FB0C4",
+     "line": "#2A4A60",
+     "accent": "#35D0DC"
+    },
+    "shape": "round",
+    "wallpaper": "Night",
+    "tap": 640,
+    "sound": "synth",
+    "good": [
+     [
+      440,
+      90
+     ],
+     [
+      660,
+      90
+     ],
+     [
+      880,
+      160
+     ]
+    ],
+    "bad": [
+     [
+      277,
+      120
+     ],
+     [
+      208,
+      220
+     ]
+    ]
+   },
+   "size": 2591,
+   "sha256": "46574490b4d655bc0d3cdf5aab82837d0b765b3abc23456b214fb5e6120fe9dc",
+   "file": "apps/themeocean/themeocean-1.tapp",
+   "icon": "icons/themeocean.png",
+   "iconSha256": "7633f11e9cbfd0ecec442b7333b2a34c4f103b4838be4bd4867cceaa33362a80"
+  },
+  {
+   "id": "themeretro",
+   "name": "Retro",
+   "version": "1.0",
+   "code": 1,
+   "type": "theme",
+   "api": 1,
+   "needs": "2.1",
+   "author": "Tide OS",
+   "text": "Amber on black, like an old computer.",
+   "changes": "First version",
+   "permissions": [],
+   "hosts": [],
+   "theme": {
+    "light": {
+     "bg": "#F3EDDC",
+     "card": "#FBF7EA",
+     "card2": "#E2D8BE",
+     "text": "#2B2208",
+     "dim": "#675A30",
+     "line": "#CDBF98",
+     "accent": "#8A6200"
+    },
+    "dark": {
+     "bg": "#0A0700",
+     "card": "#171104",
+     "card2": "#2A2009",
+     "text": "#FFC44D",
+     "dim": "#C49238",
+     "line": "#4A3A14",
+     "accent": "#FFB000"
+    },
+    "shape": "square",
+    "wallpaper": "Ember",
+    "tap": 1200,
+    "sound": "beep",
+    "good": [
+     [
+      800,
+      50
+     ],
+     [
+      1200,
+      50
+     ],
+     [
+      1600,
+      80
+     ]
+    ],
+    "bad": [
+     [
+      200,
+      260
+     ]
+    ]
+   },
+   "size": 2428,
+   "sha256": "5aa66aee7cd0dc7860f200ea36195dffb2a4a9592fc3df4974a789d48a1a8996",
+   "file": "apps/themeretro/themeretro-1.tapp",
+   "icon": "icons/themeretro.png",
+   "iconSha256": "4ce2fd18b24be1357c8038127fa82e616673f67955168347be60f199c6241673"
   },
   {
    "id": "tictactoe",

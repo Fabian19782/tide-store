@@ -1,0 +1,58 @@
+{
+ "id": "themeretro",
+ "name": "Retro",
+ "version": "1.0",
+ "code": 1,
+ "type": "theme",
+ "api": 1,
+ "needs": "2.1",
+ "author": "Tide OS",
+ "text": "Amber on black, like an old computer.",
+ "changes": "First version",
+ "permissions": [],
+ "hosts": [],
+ "theme": {
+  "light": {
+   "bg": "#F3EDDC",
+   "card": "#FBF7EA",
+   "card2": "#E2D8BE",
+   "text": "#2B2208",
+   "dim": "#675A30",
+   "line": "#CDBF98",
+   "accent": "#8A6200"
+  },
+  "dark": {
+   "bg": "#0A0700",
+   "card": "#171104",
+   "card2": "#2A2009",
+   "text": "#FFC44D",
+   "dim": "#C49238",
+   "line": "#4A3A14",
+   "accent": "#FFB000"
+  },
+  "shape": "square",
+  "wallpaper": "Ember",
+  "tap": 1200,
+  "sound": "beep",
+  "good": [
+   [
+    800,
+    50
+   ],
+   [
+    1200,
+    50
+   ],
+   [
+    1600,
+    80
+   ]
+  ],
+  "bad": [
+   [
+    200,
+    260
+   ]
+  ]
+ }
+}
